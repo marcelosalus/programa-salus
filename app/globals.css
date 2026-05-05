@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-salus-50: #f0f9ff;
+  --color-salus-100: #e0f2fe;
+  --color-salus-200: #bae6fd;
+  --color-salus-300: #7dd3fc;
+  --color-salus-400: #38bdf8;
+  --color-salus-500: #0ea5e9;
+  --color-salus-600: #0284c7;
+  --color-salus-700: #0369a1;
+  --color-salus-800: #075985;
+  --color-salus-900: #0c4a6e;
+  --color-salus-950: #082f49;
+  --color-deep: #0c2340;
+  --color-mist: #e0f2fe;
+  --color-pale: #f0f9ff;
+}
+
+html, body {
+  background: var(--color-pale);
+  color: var(--color-deep);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in {
+    animation: fadeIn 0.6s ease-out both;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
